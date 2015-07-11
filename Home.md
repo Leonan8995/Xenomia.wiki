@@ -1,4 +1,3 @@
-# Main Page
 ###### As GLOOME is essentially a GPL-friendly version of ZDoom, its wiki also applies to GLOOME. Thus, some links here may (temporarily) link to ZDoom wiki pages.
 
 ### Using GLOOME
