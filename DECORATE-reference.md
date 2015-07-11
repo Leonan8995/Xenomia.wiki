@@ -1,7 +1,7 @@
 This page will only cover GLOOME's extensions to DECORATE, for information about standard DECORATE, see [the DECORATE page on the ZDoom wiki](http://zdoom.org/wiki/DECORATE)
 
 ### Action functions
-* [A_GiveScoreToTarget]()
+* [[A_GiveScoreToTarget]]
 
 ### Actor flags
 * **PLAYER.NOFALLDEATH**  
