@@ -12,6 +12,7 @@
 * [Editing tools](http://zdoom.org/wiki/Editing_tools)  
 * [Level editing](http://zdoom.org/wiki/Level_editing)  
 * [Special lumps](http://zdoom.org/wiki/Special_lumps)  
+ * [[GAMEINFO]]
  * [MAPINFO](http://zdoom.org/wiki/MAPINFO)  
  * [SBARINFO](http://zdoom.org/wiki/SBARINFO)  
 * [Tutorials](http://zdoom.org/wiki/Tutorials)
