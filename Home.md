@@ -1,4 +1,3 @@
-***
 ### Developing Mods for GLOOME
 For the most part developing for GLOOME is the same as with ZDoom.
 However, there are a bunch of extensions.
