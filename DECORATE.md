@@ -2,9 +2,9 @@ This page only covers GLOOME's extensions to DECORATE.
 For information on standard DECORATE, see [the ZDoom Wiki page](http://zdoom.org/wiki/DECORATE).
 
 ### Action functions
-* **A_GiveScoreToTarget(int score = [actor's Score property])**
+* **A_GiveScore(int score, int ptr = AAPTR_DEFAULT)**
 
-*I will likely redo this, probably removing this function*. Self explanatory.
+Gives score to an actor.
 
 * **A_PlaySound(sound whattoplay = "weapons/pistol", int slot = CHAN_BODY, float volume = 1.0, bool looping = false, float attenuation = ATTN_NORM, float pitch = 1.0)**
 
@@ -34,7 +34,7 @@ Allows an actor's sprites to rotate based on the actor's roll angle.
 ### Actor properties
 * **Score int AmountToGive**
 
-The behaviour of this will change later. Currently, sets the default for *A_GiveScoreToTarget*.
+Works like in ECWolf, gives score to the actor's target when it dies if the target is a player.
 
 * **VisibleFilter int Pointer**
 
