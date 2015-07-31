@@ -28,10 +28,6 @@ Sets/gets the player's still/move bobbing multiplier.
 
 Set/get network game properties. (NB: These are not actually networked yet, and only work in singleplayer.)
 
-* **bool Warp(int tid_dest, fixed xofs, fixed yofs, fixed zofs, angle angle, int flags[, str success_state[, bool exact]]])**
-
-Acts like A_Warp. If the WARPF_USEPTR flag is set, tid_dest is an actor pointer instead of a TID.
-
 * **void SetInputLock(bool lock)**
 * **bool GetInputLock(void)**
 
