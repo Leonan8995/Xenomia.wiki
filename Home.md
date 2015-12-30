@@ -1,3 +1,7 @@
+### Beta Builds
+Development builds of GLOOME can be found [here](http://greyserv.net/marrub/gloome_beta_build.html)
+
+***
 ### Developing Mods for GLOOME
 For the most part developing for GLOOME is the same as with ZDoom.
 However, there are a bunch of extensions.
