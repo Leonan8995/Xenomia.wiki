@@ -60,7 +60,7 @@ Ignores x and always draws horizontally centered on screen.
 Runs a ConsoleCommand.
 
 ### Dynamic Items
-For dynamic items, globalVar is the global array this item uses to determine its state. Comparator is the number that the index of globalVar must be equal to or greater than in order for the item to be active. When inactive, dynamic items cannot be selected and will be represented by disabledPatch. When active, they display enabledPatch instead and can be selected.
+For dynamic items, globalVar is the global array this item uses to determine its state. Comparator is the number that the index of globalVar must be equal to or greater than in order for the item to be active. When inactive, dynamic items cannot be selected and will be represented by disabledPatch. When active, they display enabledPatch instead and can be selected. Since ACS globals are part of the game simulation, changes to the menu will only happen live in netgames since menus do not pause the game in multiplayer.
 
 **GlobalPatchItem \<globalVar\>, \<"enabledPatch"\>, \<"disabledPatch"\>, \<comparator\> [,\<param\>]**
 
