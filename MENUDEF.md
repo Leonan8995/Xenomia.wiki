@@ -67,7 +67,7 @@ Runs a console command when selected.
 
 
 ### Examples
-The MENUDEF entry below will show a menu with a large centered title, a command labeled ACTIVATE! that runs the script in the example at the top of this page, and two patch items that will initially be disabled and display a patch called SPPTA0. When "ACTIVATE!" is selected, the script will run, changing the value of ACS global array 2 such that the patch items will change to MRPTA0 and be selectable. These items both call the same script, which presumably denigrates the player.
+The MENUDEF entry below will show a menu with a large centered title, a command labeled ACTIVATE! that runs the script in the example at the top of this page, and two patch items that will initially be disabled and display a patch called SPPTA0. The two GlobalPatchCommand items will become active if the index corresponding to the player's playerNumber of global array 2 is greater than or equal to 5. When "ACTIVATE!" is selected, the script will run, changing the value of ACS global array 2 such that the patch items will change to MRPTA0 and be selectable. These items both call the same script, which presumably denigrates the player.
  
     LayoutMenu "TestMenu"
     {
@@ -75,8 +75,8 @@ The MENUDEF entry below will show a menu with a large centered title, a command 
 	    Position 90, 80
 	    Command "ACTIVATE!", "", "pukename \"changeGlobal\""
 	    Position 120, 120
-	    GlobalPatchCommand 2, "pukename \"yousuck\"", "MRPTA0", "SPPTA0", "", 2, 0
+	    GlobalPatchCommand 2, "pukename \"yousuck\"", "MRPTA0", "SPPTA0", "", 5, 0
 	    position 180, 120
-	    GlobalPatchCommand 2, "pukename \"yousuck\"", "MRPTA0", "SPPTA0", "", 2, 0
+	    GlobalPatchCommand 2, "pukename \"yousuck\"", "MRPTA0", "SPPTA0", "", 5, 0
     }
 
