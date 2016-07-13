@@ -4,15 +4,15 @@ Xenomia adds an additional type of menu called **LayoutMenu**. The position of L
 #### How Dynamic Items Work
 Dynamic items are controlled by ACS global arrays. The index of the array being compared is the user's playerNumber. ACS scripts that alter global arrays to change LayoutMenu items should call PlayerNumber() to get the local player's index.
 
-`Script "changeGlobal" (void)
-{
-  int x = PlayerNumber();
-  if (x >= 0)
-  {
-      menu_test[x] = 5;
-      print(s:"Changing global index: ", d:x);
-  }
-}`
+    Script "changeGlobal" (void)
+    {
+      int x = PlayerNumber();
+      if (x >= 0)
+      {
+          menu_test[x] = 5;
+          print(s:"Changing global index: ", d:x);
+      }
+    }
 
 ### LayoutMenu Items
 
