@@ -18,11 +18,19 @@ The example below changes the correct index of a global array named menu_test to
 
 ## LayoutMenu Items
 
+### Layout and Options
+
+**Position x, y**
+
+**Font "font name" [, "font color" ] [, "highlight color" ]**
+
 ### Static Items
 
 **StaticText x, y, "label"**
 
 **StaticTextCentered x, y, "label"**
+
+**Selector "graphic", x, y**
 
 **StaticPatch x, y, lumpName**
 
