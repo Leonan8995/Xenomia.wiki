@@ -25,9 +25,9 @@ The example below defines global array 2 and a script. The script changes the co
 
 Parameters   ||
 ------------ | -------------
-+Integer parameters:  |  **\<paramName\>**
-+String parameters:   |  **"\<paramName\>"**
-+Optional parameters: |  **[,\<paramName\>]**
+Integer  |  **\<paramName\>**
+String   |  **"\<paramName\>"**
+Optional |  **[,\<paramName\>]**
 
 
 
