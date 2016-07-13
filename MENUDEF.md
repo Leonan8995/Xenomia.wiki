@@ -18,9 +18,14 @@ The example below changes the correct index of a global array named menu_test to
 
 ### LayoutMenu Items
 
+#### Static Items
+
+**StaticTextCentered 0, 16, "TITLE"**
+
+#### Dynamic Items
 For dynamic items, globalVar is the global array this item uses to determine its state. Comparator is the number that the index of globalVar must be equal to or greater than in order for the item to be active. When inactive, dynamic items cannot be selected and will be represented by disabledPatch. When active, they display enabledPatch instead and can be selected.
 
-**GlobalPatchItem ( int globalVar, str enabledPatch, str disabledPatch, int comparator, int param )**
+**GlobalPatchItem <globalVar>, "<enabledPatch>", "<disabledPatch>",<comparator>, <param> **
 
 A dynamic patch item that switches between two different patches. It cannot be selected and is for decoration only.
 
