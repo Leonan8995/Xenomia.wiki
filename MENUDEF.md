@@ -23,50 +23,54 @@ The example below defines global array 2 and a script. The script changes the co
 
 ## LayoutMenu Items
 
+Integer parameters: \<paramName\>
+String parameters: "\<paramName\>"
+Optional parameters: [,\<paramName\>]
+
 ### Layout and Options
 
 **Position \<x\>, \<y\>**
 
 Sets the position of the next item. Any items without explicit x and y parameters need this, otherwise they will draw right on top of the previous element.
 
-**Font "font name" [, "font color" ] [, "highlight color" ]**
+**Font \<"font name"\> [, \<"font color"\> ] [, \<"highlight color"\> ]**
 
-**Selector "graphic", x, y**
+**Selector \<"graphic"\>, \<x\>, \<y\>**
 
 Changes the graphic used to indicate the currently selected menu item in a ListMenu. Graphic is the name of a graphic to use, "M_SKULL1" for example. using "-" as the graphic name will instead use the small cursor provided in the Console font, like in option menus, and will make it blink. The coordinates provided are offsets from the current menu item.
 
 ### Static Items
 
-**StaticText x, y, "label"**
+**StaticText \<x\>, \<y\>, \<"label"\>**
 
-**StaticTextCentered x, y, "label"**
+**StaticTextCentered \<x\>,\<y\>, \<"label"\>**
 
 Ignores x and always draws horizontally centered on screen.
 
-**StaticPatch x, y, lumpName**
+**StaticPatch \<x\>, \<y\>, \<lumpName\>**
 
-**StaticPatchCentered x, y, lumpName**
+**StaticPatchCentered \<x\>, \<y\>, \<lumpName\>**
 
 Ignores x and always draws horizontally centered on screen.
 
 ### Selectable Items
 
-**Command "label", "command"**
+**Command \<"label"\>, \<"command"\>**
 
 Runs a ConsoleCommand.
 
 ### Dynamic Items
 For dynamic items, globalVar is the global array this item uses to determine its state. Comparator is the number that the index of globalVar must be equal to or greater than in order for the item to be active. When inactive, dynamic items cannot be selected and will be represented by disabledPatch. When active, they display enabledPatch instead and can be selected.
 
-**GlobalPatchItem globalVar, "enabledPatch", "disabledPatch", comparator, param**
+**GlobalPatchItem \<globalVar\>, \<"enabledPatch"\>, \<"disabledPatch"\>, \<comparator\> [,\<param\>]**
 
 A dynamic patch item that switches between two different patches. It cannot be selected and is for decoration only.
 
-**GlobalPatchSubmenu globalVar, "subMenu", "enabledPatch", "disabledPatch", comparator, param**
+**GlobalPatchSubmenu \<globalVar\>, \<"subMenu"\>, \<"enabledPatch"\>, \<"disabledPatch"\>, \<comparator\> [,\<param\>]**
 
 Dynamic patch item that opens a submenu when selected.
 
-**GlobalPatchCommand globalVar, "command", "enabledPatch", "disabledPatch", comparator, param**
+**GlobalPatchCommand \<globalVar\>, \<"command"\>, \<"enabledPatch"\>, \<"disabledPatch"\>, \<comparator\> [,\<param\>]**
 
 Runs a console command when selected.
 
