@@ -1,0 +1,1 @@
+The Xenomia name is the property of Tiny Tuttle Studios. Wiki text is licensed under the Creative Commons Attribution International 4.0 license <https://creativecommons.org/licenses/by/4.0/>
