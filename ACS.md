@@ -1,5 +1,5 @@
 ## Xenomia
-* **void OpenMenu(str menuName)
+* **void OpenMenu(str menuName)**
 Opens a menu defined in MENUDEFS.
 
 ##GLOOME
