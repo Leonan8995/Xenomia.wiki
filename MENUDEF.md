@@ -47,9 +47,9 @@ Changes the graphic used to indicate the currently selected menu item in a ListM
 
 Ignores x and always draws horizontally centered on screen.
 
-**StaticPatch \<x\>, \<y\>, \<lumpName\>**
+**StaticPatch \<x\>, \<y\>, \<"lumpName"\>**
 
-**StaticPatchCentered \<x\>, \<y\>, \<lumpName\>**
+**StaticPatchCentered \<x\>, \<y\>, \<"lumpName"\>**
 
 Ignores x and always draws horizontally centered on screen.
 
