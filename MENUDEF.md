@@ -25,7 +25,7 @@ The example below defines global array 2 and a script. The script changes the co
 
 ### Layout and Options
 
-**Position x, y**
+**Position \<x\>, \<y\>**
 
 Sets the position of the next item. Any items without explicit x and y parameters need this, otherwise they will draw right on top of the previous element.
 
