@@ -24,13 +24,13 @@ The example below changes the correct index of a global array named menu_test to
 
 **Font "font name" [, "font color" ] [, "highlight color" ]**
 
+**Selector "graphic", x, y**
+
 ### Static Items
 
 **StaticText x, y, "label"**
 
 **StaticTextCentered x, y, "label"**
-
-**Selector "graphic", x, y**
 
 **StaticPatch x, y, lumpName**
 
