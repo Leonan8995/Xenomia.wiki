@@ -5,6 +5,7 @@
 Xenomia adds or changes several features from GLOOME. These are documented in the following pages:
 * [[ACS]]
 * [[DECORATE]]
+* [[MENUDEF]]
 * [[TEAMINFO]]
 
 ***
