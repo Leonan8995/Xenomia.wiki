@@ -23,7 +23,7 @@ The example below defines global array 2 and a script. The script changes the co
 
 ## LayoutMenu Items
 
-Parameters   ||
+Parameters   |    Format
 ------------ | -------------
 Integer  |  **\<paramName\>**
 String   |  **"\<paramName\>"**
