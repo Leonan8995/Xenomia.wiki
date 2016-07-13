@@ -1,0 +1,1 @@
+Xenomia adds one new property to ZDoom's [TEAMINFO](http://zdoom.org/wiki/TEAMINFO)lump 
