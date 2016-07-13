@@ -23,11 +23,11 @@ The example below defines global array 2 and a script. The script changes the co
 
 ## LayoutMenu Items
 
-Integer parameters: **\<paramName\>**
+Integer parameters:    **\<paramName\>**
 
-String parameters: **"\<paramName\>"**
+String parameters:     **"\<paramName\>"**
 
-Optional parameters: **[,\<paramName\>]**
+Optional parameters:   **[,\<paramName\>]**
 
 
 ### Layout and Options
