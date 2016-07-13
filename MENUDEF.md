@@ -70,12 +70,12 @@ Runs a console command when selected.
 
     LayoutMenu "TestMenu"
     {
-	StaticTextCentered 0, 16, "TITLE"
-	Position 90, 80
-	Command "ACTIVATE!", "", "pukename \"changeGlobal\""
-	Position 120, 120
-	GlobalPatchCommand 2, "pukename \"yousuck\"", "MRPTA0", "SPPTA0", "", 2, 0
-	position 180, 120
-	GlobalPatchCommand 2, "pukename \"yousuck\"", "MRPTA0", "SPPTA0", "", 2, 0
+	    StaticTextCentered 0, 16, "TITLE"
+	    Position 90, 80
+	    Command "ACTIVATE!", "", "pukename \"changeGlobal\""
+	    Position 120, 120
+	    GlobalPatchCommand 2, "pukename \"yousuck\"", "MRPTA0", "SPPTA0", "", 2, 0
+	    position 180, 120
+	    GlobalPatchCommand 2, "pukename \"yousuck\"", "MRPTA0", "SPPTA0", "", 2, 0
     }
 
