@@ -2,7 +2,7 @@
 
 ***
 ### Xenomia-Specific additions.
-Xenomia adds or changes several features from GLOOME. These are documented in the following pages:
+Xenomia adds or changes several features from GLOOME, and GLOOME does the save vs. GZDoom. These are documented in the following pages:
 * [[ACS]]
 * [[DECORATE]]
 * [[MENUDEF]]
