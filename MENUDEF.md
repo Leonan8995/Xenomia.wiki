@@ -67,7 +67,8 @@ Runs a console command when selected.
 
 
 ### Examples
-
+The MENUDEF entry below will show a menu with a large centered title, a command labeled ACTIVATE! that runs the script in the example at the top of this page, and two patch items that will initially be disabled and display a patch called SPPTA0. When "ACTIVATE!" is selected, the script will run, changing the value of ACS global array 2 such that the patch items will change to MRPTA0 and be selectable. These items both call the same script, which presumably denigrates the player.
+ 
     LayoutMenu "TestMenu"
     {
 	    StaticTextCentered 0, 16, "TITLE"
