@@ -2,6 +2,11 @@ This page only covers GLOOME's extensions to DECORATE.
 For information on standard DECORATE, see [the ZDoom Wiki page](http://zdoom.org/wiki/DECORATE).
 
 ### Action functions
+
+* **A_CustomMissile(string missiletype, float spawnheight, int spawnofs_horiz, angle angle, int aimflags, angle pitch)**
+
+Aimflags now has CMF_TRANSFERTRANSLATION with a raw value of 256. This works exactly like SXF_TRANSFERTRANSLATION does for SpawnItem_Ex where the caller's translation is transferred to the newly spawned projectile.
+
 * **A_GiveScore(int score, int ptr = AAPTR_DEFAULT)**
 
 Gives score to an actor.
