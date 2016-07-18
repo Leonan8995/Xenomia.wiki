@@ -1,8 +1,8 @@
 This page only covers Xenomia and GLOOME's extensions to DECORATE.
 For information on standard DECORATE, see [the ZDoom Wiki page](http://zdoom.org/wiki/DECORATE).
 
-### Capture Point Logic
-## Action functions
+## Capture Point Logic
+#### Action functions
 
 * **A_CheckCapture(float range, string state, int flags)**
 
