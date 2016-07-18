@@ -71,6 +71,10 @@ Prevents the player camera from lowering upon death.
 
 Allows an actor's sprites to rotate based on the actor's roll angle.
 
+* **NEVERTARGET**
+
+If set using A_ChangeFlag, any monsters currently targeting this one will stop targeting it the next time they call A_Chase.
+
 ### Actor properties
 * **Score int AmountToGive**
 
