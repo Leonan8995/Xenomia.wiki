@@ -18,19 +18,19 @@ Updates the status of a capture point and jumps to "state" if the point has eith
 
 Used to determine how fast a player or monster can capture a capture point. Every call to A_CheckCapture will total the CaptureWeight of all eligible players and monsters within the capture radius. If the point is uncontested, its CaptureProgress will be increased by that total.
 
-* **CaptureThreshold**
+* **CaptureThreshold int threshold**
 
 Used by capture points, determines how much time they will take to capture. If CaptureProgress is greater than CaptureThreshold, the point has been captured.
 
-* **CaptureProgress**
+* **CaptureProgress int progress**
 
 Used by capture points, set by A_CheckCapture. Normally starts at zero.
 
-* **PossessingPlayer**
+* **PossessingPlayer int playerNum**
 
 The player number who currently owns this capture point. A value of -1 means that no player owns the point.
 
-* **CapturingPlayer**
+* **CapturingPlayer int playerNum**
 
 Player number who is currently capturing or decapturing a capture point.
 
