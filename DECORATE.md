@@ -9,7 +9,7 @@ For information on standard DECORATE, see [the ZDoom Wiki page](http://zdoom.org
 Updates the status of a capture point and jumps to "state" if the point has either been captured or decaptured. 
 * __range__: Radius, in map units, that potential capturing players and minions must be within.
 * __state__: A state to jump to if the point has been captured or decaptured.
-*__flags__:
+* __flags__:
     * **CCF_CUBE**: Uses a cube to determine proximity. If this flag is not set, a sphere is used instead.
 
 ### Action functions
