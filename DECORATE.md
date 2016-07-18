@@ -2,7 +2,7 @@ This page only covers Xenomia and GLOOME's extensions to DECORATE.
 For information on standard DECORATE, see [the ZDoom Wiki page](http://zdoom.org/wiki/DECORATE).
 
 ## Capture Point Logic
-#### Action functions
+### Action functions
 
 * **A_CheckCapture(float range, string state, int flags)**
 
@@ -12,6 +12,30 @@ Updates the status of a capture point and jumps to "state" if the point has eith
 * __flags__:
     * **CCF_CUBE**: Uses a cube to determine proximity. If this flag is not set, a sphere is used instead.
 
+### Actor Properties
+
+* **CaptureWeight int weight**
+
+Used to determine how fast a player or monster can capture a capture point. Every call to A_CheckCapture will total the CaptureWeight of all eligible players and monsters within the capture radius. If the point is uncontested, its CaptureProgress will be increased by that total.
+
+* **CaptureThreshold**
+
+Used by capture points, determines how much time they will take to capture. If CaptureProgress is greater than CaptureThreshold, the point has been captured.
+
+* **CaptureProgress**
+
+Used by capture points, set by A_CheckCapture. Normally starts at zero.
+
+* **PossessingPlayer**
+
+The player number who currently owns this capture point. A value of -1 means that no player owns the point.
+
+* **CapturingPlayer**
+
+Player number who is currently capturing or decapturing a capture point.
+
+
+## General Additions
 ### Action functions
 
 * **A_CustomMissile(string missiletype, float spawnheight, int spawnofs_horiz, angle angle, int aimflags, angle pitch)**
