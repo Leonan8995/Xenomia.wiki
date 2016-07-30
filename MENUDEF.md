@@ -33,6 +33,9 @@ Optional |  **[,\<paramName\>]**
 
 ### Layout and Options
 
+**HoldKey \<scancode\>**
+Defines a key that, if released, will close the menu. Ideally the same key should be used to open the menu. This way a menu can be active only when a key is held, rather than toggled on and off. The engine currently uses ASCII decimal scancodes as defined here: [scancode reference](http://www.asciitable.com/).
+
 **Position \<x\>, \<y\>**
 
 Sets the position of the next item. Any items without explicit x and y parameters need this, otherwise they will draw right on top of the previous element.
