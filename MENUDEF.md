@@ -81,11 +81,11 @@ Dynamic patch item that opens a submenu when selected.
 
 Runs a console command when selected.
 
-**GlobalTextSwitchCommand \<"enabledText"\>, \<"disabledText"\>, \<"lockedText"\>, \<hotkey\>, \<"command"\>, \<global\>, \<comparator\>, \<switchGlobal\>, \<switchComparator\>
+**GlobalTextSwitchCommand \<"enabledText"\>, \<"disabledText"\>, \<"lockedText"\>, \<hotkey\>, \<"command"\>, \<global\>, \<comparator\>, \<switchGlobal\>, \<switchComparator\>**
 
 This is a fairly complex command that allows a single text command to have three states. When locked, the item is inactive and displays the locked text. When enabled, the item displays the enabled text and will execute "command" when clicked or selected. When disabled, the item displays the disabled text and is inactive. As an example:
 
-GlobalTextSwitchCommand "Research Avenger Upgrade", "Avenger Upgrade", "Avenger Upgrade Unlocks at Tier 2", "", "pukename \"agAvengerUnlockCheck\"", 4, 1, 3, 2
+    GlobalTextSwitchCommand "Research Avenger Upgrade", "Avenger Upgrade", "Avenger Upgrade Unlocks at Tier 2", "", "pukename \"agAvengerUnlockCheck\"", 4, 1, 3, 2
 
 Here the item's global value is 4, and the comparator is 1. This means that the item is enable if index 1 of global 4 (the units array) is greater than or equal to 1, i.e. if Sporetasts have been unlocked. 
 
