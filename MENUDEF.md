@@ -81,6 +81,17 @@ Dynamic patch item that opens a submenu when selected.
 
 Runs a console command when selected.
 
+**GlobalTextSwitchCommand \<"enabledText"\>, \<"disabledText"\>, \<"lockedText"\>, \<hotkey\>, \<"command"\>, \<global\>, \<comparator\>, \<switchGlobal\>, \<switchComparator\>
+
+This is a fairly complex command that allows a single text command to have three states. When locked, the item is inactive and displays the locked text. When enabled, the item displays the enabled text and will execute "command" when clicked or selected. When disabled, the item displays the disabled text and is inactive. As an example:
+
+GlobalTextSwitchCommand "Research Avenger Upgrade", "Avenger Upgrade", "Avenger Upgrade Unlocks at Tier 2", "", "pukename \"agAvengerUnlockCheck\"", 4, 1, 3, 2
+
+Here the item's global value is 4, and the comparator is 1. This means that the item is enable if index 1 of global 4 (the units array) is greater than or equal to 1, i.e. if Sporetasts have been unlocked. 
+
+Switch globals work slightly differently. While the enabled / disabled state assumes the global variable is an array that has 24 indices for each player (and adds the playernumber*24 to the comparator), switch globals assume that the global variable has one index per player, for a total of 8 indices. The switch global in this case is 3 (highest tier unlocked per player) and its comparator is 2. Therefore, if switchGlobal[player number] is less than 2, this item will be locked. In other words, the item will be locked for the current player until they have unlocked tier 2.
+
+If the item is not locked, and not enabled (in that order), then it is disabled. This behavior allows the player to fulfill the enabling condition, unlocking Sporetasts, but still see the locked text because tier 2 has not been achieved yet.
 
 ### Examples
 The MENUDEF entry below will show a menu with a large centered title, a command labeled ACTIVATE! that runs the script in the example at the top of this page, and two patch items that will initially be disabled and display a patch called SPPTA0. The two GlobalPatchCommand items will become active if the index corresponding to the player's playerNumber of global array 2 is greater than or equal to 5. When "ACTIVATE!" is selected, the script will run, changing the value of ACS global array 2 such that the patch items will change to MRPTA0 and be selectable. These items both call the same script, which presumably denigrates the player.
